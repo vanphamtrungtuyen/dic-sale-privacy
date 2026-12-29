@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vanphamtrungtuyen.github.io/dic-sale-privacy/
